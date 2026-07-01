@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juninho — Portfólio Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!--cabeçalho-->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-bracket">&lt;</span>Juninho<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#inicio">início</a></li>
+          <li><a href="#sobre">sobre</a></li>
+          <li><a href="#projetos">projetos</a></li>
+          <li><a href="#contato">contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+        <span id="theme-icon">🌙</span>
+      </button>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- seção inicial/hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <p class="eyebrow">// portfólio.iniciar()</p>
+          <h1>Olá, eu sou o <span class="accent">Juninho</span>.<br>Construo interfaces para a web.</h1>
+          <p class="hero-subtitle">
+            Estudante e desenvolvedor front-end, focado em transformar ideias em
+            páginas funcionais, organizadas e fáceis de usar — com HTML, CSS e JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+            <a href="#contato" class="btn btn-outline">Falar comigo</a>
+          </div>
+        </div>
+        <!--Sobre (bloco tematico)-->
+        <div class="hero-window code-window" aria-hidden="true">
+          <div class="window-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="window-title">sobre-mim.js</span>
+          </div>
+          <pre class="window-code"><code><span class="kw">const</span> dev = {
+  nome: <span class="str">"Juninho"</span>,
+  curso: <span class="str">"Desenvolvimento Web"</span>,
+  cidade: <span class="str">"Teresina, PI"</span>,
+  stack: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>],
+  disponivel: <span class="kw">true</span>
+};</code></pre>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- sobre o portifolio -->
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="window-title">README.md</span>
+          </div>
+          <div class="window-body">
+            <p class="eyebrow">// sobre este portfólio</p>
+            <h2>Sobre o projeto</h2>
+            <p>
+              Este site foi desenvolvido como <strong>trabalho final da disciplina de Desenvolvimento Web</strong>,
+              com o objetivo de aplicar, em um único projeto, conceitos de HTML semântico, CSS e JavaScript.
+            </p>
+            <p>
+              A proposta foi criar um <strong>portfólio pessoal</strong> para apresentar quem sou, o que sei
+              fazer e como entrar em contato — um modelo simples de site que qualquer desenvolvedor
+              em início de carreira pode usar como cartão de visitas digital.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--habilidades e uso do dia a dia-->
+    <section id="habilidades" class="habilidades">
+      <div class="container">
+        <p class="eyebrow">// stack.listar()</p>
+        <h2>O que eu uso no dia a dia</h2>
+
+        <div class="cards-grid">
+
+          <article class="card">
+            <img src="img/html.svg" alt="Ícone laranja representando a linguagem HTML5" class="card-icon">
+            <h3>HTML Semântico</h3>
+            <p>Estruturo páginas com tags como <code>header</code>, <code>main</code>, <code>section</code> e <code>footer</code>, deixando o conteúdo organizado e acessível.</p>
+          </article>
+
+          <article class="card">
+            <img src="img/css.svg" alt="Ícone azul representando a linguagem CSS3" class="card-icon">
+            <h3>CSS &amp; Layout</h3>
+            <p>Aplico estilos com Flexbox e Grid para montar layouts responsivos, cuidando de cores, espaçamentos e tipografia.</p>
+          </article>
+
+          <article class="card">
+            <img src="img/js.svg" alt="Ícone amarelo representando a linguagem JavaScript" class="card-icon">
+            <h3>JavaScript Básico</h3>
+            <p>Adiciono interatividade simples: validação de formulário, troca de tema e respostas a cliques do usuário.</p>
+          </article>
+
+          <article class="card">
+            <img src="img/git.svg" alt="Ícone laranja representando a ferramenta Git" class="card-icon">
+            <h3>Organização</h3>
+            <p>Separo o projeto em pastas (<code>css/</code>, <code>js/</code>, <code>img/</code>) para manter o código limpo e fácil de manter.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!--projetos(todos ficticios)-->
+    <section id="projetos" class="projetos">
+      <div class="container">
+        <p class="eyebrow">// projetos.listar()</p>
+        <h2>Alguns projetos</h2>
+
+        <div class="cards-grid projetos-grid">
+
+          <article class="card project-card">
+            <img src="img/projeto1.svg" alt="Tela ilustrativa de um site de loja virtual fictícia" class="project-thumb">
+            <div class="project-info">
+              <h3>Loja Virtual</h3>
+              <p>Página institucional com catálogo de produtos em cards e formulário de contato.</p>
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="img/projeto2.svg" alt="Tela ilustrativa de uma página de divulgação de evento" class="project-thumb">
+            <div class="project-info">
+              <h3>Página de Evento</h3>
+              <p>Landing page para divulgação de um evento acadêmico, com seção de programação e inscrição.</p>
+              <span class="tag">HTML</span><span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="img/projeto3.svg" alt="Tela ilustrativa de um site institucional de ONG" class="project-thumb">
+            <div class="project-info">
+              <h3>Site de ONG</h3>
+              <p>Site institucional apresentando causas, ações e formulário para voluntários.</p>
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!--formulario para entrar em contato-->
+    <section id="contato" class="contato">
+      <div class="container">
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="window-title">contato.html</span>
+          </div>
+          <div class="window-body">
+            <p class="eyebrow">// contato.enviar()</p>
+            <h2>Vamos conversar?</h2>
+            <p>Preencha o formulário abaixo para entrar em contato ou propor um projeto.</p>
+
+            <form id="form-contato" class="form-contato" novalidate>
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Sobre o que você quer falar?" required>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!--rodape-->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="ano-atual"></span> Juninho. Projeto acadêmico — Faculdade PIT.</p>
+      <p class="footer-sub">Desenvolvido com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
